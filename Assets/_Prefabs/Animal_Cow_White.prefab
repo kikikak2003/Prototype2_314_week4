@@ -1058,6 +1058,8 @@ GameObject:
   - component: {fileID: 7360277073237327581}
   - component: {fileID: 4869329108489199758}
   - component: {fileID: 1717348815362301703}
+  - component: {fileID: 2011308380854613475}
+  - component: {fileID: -4282662463152417877}
   m_Layer: 0
   m_Name: Animal_Cow_White
   m_TagString: Untagged
@@ -1130,6 +1132,39 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
   topBound: 30
   lowerBound: -10
+--- !u!65 &2011308380854613475
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4846279918996861089}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 14.505759, y: 35.869934, z: 46.3342}
+  m_Center: {x: 0.100615285, y: 15.07534, z: -0.88310236}
+--- !u!114 &-4282662463152417877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4846279918996861089}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b109eac20429834da8f926601405dd2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectColllisions
 --- !u!1 &5140906529010336034
 GameObject:
   m_ObjectHideFlags: 0

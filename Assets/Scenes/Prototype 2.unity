@@ -131,6 +131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Food_Pizza_01 1 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 833722126331612932, guid: 36b078ae695a1764d8c50e7ed8e77a7b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4468042293000698642, guid: 36b078ae695a1764d8c50e7ed8e77a7b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.5863959
@@ -393,6 +397,58 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 425805626}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &445198077
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 445198078}
+  - component: {fileID: 445198079}
+  m_Layer: 0
+  m_Name: SpawnManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &445198078
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 445198077}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &445198079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 445198077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83e2a590d8edbe448b07b6087528808a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
+  animalPrefabs:
+  - {fileID: 4393905448690475772, guid: b8f7d771ea58b574691beaa4b16a5c46, type: 3}
+  - {fileID: 4846279918996861089, guid: 4ad45ed54e428c84fbc44ce0de1db5a1, type: 3}
+  - {fileID: 8231249132832862399, guid: 32717f7c5cdb237409806ec976772b6f, type: 3}
+  spawnRangeX: 15
+  spawnPosZ: 20
+  startDelay: 2
+  spawnInterval: 1
 --- !u!1 &475985833
 GameObject:
   m_ObjectHideFlags: 0
@@ -544,7 +600,7 @@ Camera:
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 45
-  orthographic: 0
+  orthographic: 1
   orthographic size: 10
   m_Depth: -1
   m_CullingMask:
@@ -733,7 +789,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   projectilePrefab: {fileID: 833722126331612932, guid: 36b078ae695a1764d8c50e7ed8e77a7b, type: 3}
   horizontalInput: 0
-  speed: 30
+  speed: 35
   xRange: 15
 --- !u!1 &1590138454
 GameObject:
@@ -877,6 +933,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Animal_Cow_White
       objectReference: {fileID: 0}
+    - target: {fileID: 4846279918996861089, guid: 4ad45ed54e428c84fbc44ce0de1db5a1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -934,6 +994,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Animal_Horse_Black
       objectReference: {fileID: 0}
+    - target: {fileID: 8231249132832862399, guid: 32717f7c5cdb237409806ec976772b6f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -950,6 +1014,10 @@ PrefabInstance:
     - target: {fileID: 4393905448690475772, guid: b8f7d771ea58b574691beaa4b16a5c46, type: 3}
       propertyPath: m_Name
       value: Animal_Chicken_White
+      objectReference: {fileID: 0}
+    - target: {fileID: 4393905448690475772, guid: b8f7d771ea58b574691beaa4b16a5c46, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6611366650760336228, guid: b8f7d771ea58b574691beaa4b16a5c46, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1008,3 +1076,4 @@ SceneRoots:
   - {fileID: 4766224033484370436}
   - {fileID: 7151635946829094128}
   - {fileID: 60122964}
+  - {fileID: 445198078}

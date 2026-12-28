@@ -13,6 +13,7 @@ public class DestroyOutOfBounds : MonoBehaviour
         }
         else if(z < lowerBound)
         {
+            Debug.Log("Game Over!");
             Destroy(gameObject);
         }
     }
