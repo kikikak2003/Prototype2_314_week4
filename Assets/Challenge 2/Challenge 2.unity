@@ -571,6 +571,7 @@ MonoBehaviour:
       m_Flags: 0
     m_Flags: 0
     m_Priority: 0
+  cooldown: 0.3
 --- !u!4 &355618745
 Transform:
   m_ObjectHideFlags: 0
